@@ -1,0 +1,6 @@
+.env
+backend-api/.env
+android-app/.gradle/
+android-app/local.properties
+android-app/**/build/
+.idea/
